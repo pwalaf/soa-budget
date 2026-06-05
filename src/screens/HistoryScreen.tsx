@@ -123,11 +123,11 @@ const historyStyles = StyleSheet.create({
   exportButton: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 8,
     backgroundColor: '#2563EB',
-    paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 12,
+    marginLeft: -32,
+    paddingHorizontal: 12,
   },
   exportButtonText: {
     fontSize: 14,

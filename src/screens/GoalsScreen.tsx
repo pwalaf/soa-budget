@@ -168,6 +168,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
     paddingVertical: 8,
     borderRadius: 12,
+    marginLeft: -50,
   },
   addButtonText: {
     fontSize: 14,
